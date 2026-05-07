@@ -1,7 +1,7 @@
 # visual_demo.py
 
 import matplotlib
-matplotlib.use("MacOSX")  # Important : avant matplotlib.pyplot
+matplotlib.use("TkAgg")  # Windows : utilise TkAgg à la place
 
 import os
 import argparse

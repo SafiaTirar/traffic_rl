@@ -28,3 +28,6 @@ figures/
 
 # Rapport
 report/
+*.aux
+*.log
+*.out
